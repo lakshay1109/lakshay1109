@@ -1,5 +1,5 @@
 # 💫 About Me:
-- Student at Bharati Vidhyapeeth's College of Enginnering<br>- Tech Head @MLSAC BVP<br>- Full Stack Developer.<br>- AI ML Enthusiast.<br>- Currrently working on the RAG systems and on working of the transformaers.<br>- Sharping DSA & CP skills daily.<br>- I am a Happy Being.<br>- An Orator and Toastmaster.
+- Student at Bharati Vidhyapeeth's College of Enginnering<br>- Ex- Intern @Ministry of Women and Child Welfare<br>- Founder@The BVCOE Coder's Cup<br>- Tech Head @MLSAC BVP<br>- Full Stack Developer.<br>- AI ML Engineer.<br>- Currrently working on the RAG systems and on working of the transformaers.<br>- Sharping DSA & CP skills daily.<br>- I am a Happy Being.<br>- An Orator and Toastmaster.
 
 
 ## 🌐 Socials:
